@@ -1,0 +1,11 @@
+{
+  "name": "cv-local",
+  "owner": { "name": "ClaudeVerse" },
+  "plugins": [
+    {
+      "name": "cv-security",
+      "source": "./",
+      "description": "RedM/FiveM resource security hardening"
+    }
+  ]
+}
