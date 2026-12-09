@@ -1,0 +1,8 @@
+{
+  "name": "cv-security",
+  "version": "1.1.0",
+  "description": "Advanced RedM/FiveM resource security engineering: server-authoritative hardening, event mapping, honeypot detection, dependency and secret scanning, safe tests, security scorecards, backups, rollback, and bilingual Sinhala/English SECURITY.md documentation.",
+  "author": {
+    "name": "ClaudeVerse"
+  }
+}
